@@ -1,0 +1,9 @@
+{
+  // One free Cloudflare Worker serves both the site (dist/) and the booking API.
+  "name": "abrar-moto",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "dist", "run_worker_first": ["/api/*"] },
+  // The id of the online database, as printed by "wrangler d1 create".
+  "d1_databases": [{ "binding": "DB", "database_name": "abrar-moto", "database_id": "c4db6254-88be-4f9b-9f7e-bc07e7ce9177" }]
+}

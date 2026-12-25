@@ -1,0 +1,215 @@
+{
+  "name": "Abrar Moto",
+  "tagline": {
+    "fr": "Scooters et motos",
+    "en": "Scooters and motorcycles",
+    "ar": "سكوترات ودراجات نارية"
+  },
+  "whatsappNumber": "+212701146769",
+  "phone": "+212 701 146 769",
+  "address": {
+    "fr": "24 avenue des Orangers, quartier Abrar (adresse fictive)",
+    "en": "24 avenue des Orangers, Abrar district (sample address)",
+    "ar": "24 شارع البرتقال، حي أبرار (عنوان وهمي)"
+  },
+  "hours": {
+    "open": "09:00",
+    "close": "19:00",
+    "closedDays": [
+      7
+    ],
+    "timeZone": "Africa/Casablanca"
+  },
+  "monthlyMonths": 24,
+  "colors": {
+    "bg": "#f5f6f9",
+    "card": "#ffffff",
+    "ink": "#111b3c",
+    "muted": "#535b74",
+    "line": "#dde1ea",
+    "blue": "#1f45c7",
+    "onblue": "#ffffff",
+    "tag": "#ffd21f",
+    "ontag": "#111b3c"
+  },
+  "darkColors": {
+    "bg": "#0e1329",
+    "card": "#171e38",
+    "ink": "#eef0f8",
+    "muted": "#a9b0c7",
+    "line": "#2e3758",
+    "blue": "#a3b8ff",
+    "onblue": "#0e1329",
+    "tag": "#ffd21f",
+    "ontag": "#111b3c"
+  },
+  "uses": [
+    {
+      "id": "city",
+      "photo": "scooter-city",
+      "name": {
+        "fr": "La ville",
+        "en": "The city",
+        "ar": "المدينة"
+      }
+    },
+    {
+      "id": "delivery",
+      "photo": "scooter-plus",
+      "name": {
+        "fr": "La livraison",
+        "en": "Delivery",
+        "ar": "التوصيل"
+      }
+    },
+    {
+      "id": "road",
+      "photo": "tour",
+      "name": {
+        "fr": "La route",
+        "en": "The road",
+        "ar": "الطريق"
+      }
+    }
+  ],
+  "engines": [
+    "49",
+    "110",
+    "125",
+    "150+"
+  ],
+  "bikes": [
+    {
+      "id": "scooter-city",
+      "name": "Medina 125",
+      "cc": "125",
+      "use": "city",
+      "price": 17500,
+      "badge": "promo",
+      "photo": "/photos/scooter-city.webp",
+      "info": {
+        "fr": "Automatique avec coffre arrière",
+        "en": "Automatic with rear box",
+        "ar": "أوتوماتيكي مع صندوق خلفي"
+      },
+      "was": 18900
+    },
+    {
+      "id": "scooter-plus",
+      "name": "Courier 125",
+      "cc": "125",
+      "use": "delivery",
+      "price": 16200,
+      "badge": "new",
+      "photo": "/photos/scooter-plus.webp",
+      "info": {
+        "fr": "Coffre et grande selle",
+        "en": "Top box and long seat",
+        "ar": "صندوق ومقعد طويل"
+      }
+    },
+    {
+      "id": "scooter-retro",
+      "name": "Riviera 49",
+      "cc": "49",
+      "use": "city",
+      "price": 9900,
+      "badge": "new",
+      "photo": "/photos/scooter-retro.webp",
+      "info": {
+        "fr": "Automatique, léger et facile",
+        "en": "Automatic, light and easy",
+        "ar": "أوتوماتيكي، خفيف وسهل"
+      }
+    },
+    {
+      "id": "cub-110",
+      "name": "Cargo 110",
+      "cc": "110",
+      "use": "delivery",
+      "price": 7800,
+      "badge": "used",
+      "photo": "/photos/cub-110.webp",
+      "info": {
+        "fr": "Économique, pour les courses",
+        "en": "Thrifty, made for errands",
+        "ar": "اقتصادي للمشاوير"
+      },
+      "year": 2023,
+      "km": 14000
+    },
+    {
+      "id": "street-gold",
+      "name": "Atlas 125",
+      "cc": "125",
+      "use": "road",
+      "price": 15900,
+      "badge": "new",
+      "photo": "/photos/street-gold.webp",
+      "info": {
+        "fr": "5 vitesses, frein à disque",
+        "en": "5 gears, disc brake",
+        "ar": "5 سرعات وفرامل قرصية"
+      }
+    },
+    {
+      "id": "street-blue",
+      "name": "Falcon 300",
+      "cc": "150+",
+      "use": "road",
+      "price": 32000,
+      "badge": "last",
+      "photo": "/photos/street-blue.webp",
+      "info": {
+        "fr": "Sportive, pour les longs trajets",
+        "en": "Sporty, for longer rides",
+        "ar": "رياضية للمسافات الطويلة"
+      }
+    },
+    {
+      "id": "classic",
+      "name": "Heritage 400",
+      "cc": "150+",
+      "use": "road",
+      "price": 38000,
+      "badge": "new",
+      "photo": "/photos/classic.webp",
+      "info": {
+        "fr": "Style classique",
+        "en": "Classic style",
+        "ar": "طراز كلاسيكي"
+      }
+    },
+    {
+      "id": "trail",
+      "name": "Dune 250",
+      "cc": "150+",
+      "use": "road",
+      "price": 29000,
+      "badge": "promo",
+      "photo": "/photos/trail.webp",
+      "info": {
+        "fr": "Route et piste",
+        "en": "Road and dirt tracks",
+        "ar": "للطرق والمسالك"
+      },
+      "was": 31500
+    },
+    {
+      "id": "tour",
+      "name": "Voyager 650",
+      "cc": "150+",
+      "use": "road",
+      "price": 42000,
+      "badge": "used",
+      "photo": "/photos/tour.webp",
+      "info": {
+        "fr": "Valises et pare-brise",
+        "en": "Panniers and windscreen",
+        "ar": "حقائب وواقي رياح"
+      },
+      "year": 2022,
+      "km": 21000
+    }
+  ]
+}
